@@ -36,7 +36,7 @@ public static void registerDatapackRegistries(DataPackRegistryEvent.NewRegistry 
 }
 ```
 And then finally, we can register the provider. This is a little different than usually, though:
-```
+```java
 @SubscribeEvent
 public static void gatherData(GatherDataEvent event) {
     event.getGenerator().getVanillaPack(event.includeServer()).addProvider(output -> new DatapackRegistryGenerator(
